@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-image: url(/assets/imagenes/Fondo-Loggin.jpeg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  width: 90%;
+  max-width: 400px;
+  padding: 0.5rem;
+  background-color: black;
+  border-radius: 10px;
+  border: 1px solid black;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+ 
+}
+form {
+  width: 100%;
+  height: 70%;
+  margin: auto;
+  text-align: center;
+}
+form h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 2.5rem;
+  margin-bottom: 0.5rem;
+  background-color: black;
+  border: 1px solid white;
+}
+
+.box input {
+  flex: 1;
+  height: 100%;
+  padding: 1rem;
+  margin-right: auto;
+  background-color: rgba(128, 128, 128, 0.5);
+  color: white;
+  outline: none;
+}
+
+.box input::placeholder {
+  color: white;
+}
+.box span,
+.box svg {
+  flex: 0 0 2rem;
+  text-align: center;
+}
+
+.container form button ,.container form a{
+  color: white;
+  background-color: #162b4e;
+  border-color: #162b4e;
+  border-radius: 3px;
+}
+p{
+   font-size: small;
+   margin-bottom: 1rem;
+   text-align: center;
+}
+a{
+   text-decoration: none;
+   color: white;
+   font-size: small;
+}
+.text{
+   display: flex;
+   justify-content: center;
+   gap: 0.2rem;
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: 60%;
+    max-width: 500px;
+  }
+
+  .box {
+    height: 3rem;
+  }
+
+  form label {
+    font-size: 2.2rem;
+  }
+}
